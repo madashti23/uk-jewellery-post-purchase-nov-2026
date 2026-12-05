@@ -1,0 +1,21 @@
+month,metric,group,value,unit,notes,source_url
+2026-11,total_nov_2026_reviews,All 21 UK Retailers,9518,reviews,"8,145 across 8 UK chains + 1,373 across 13 UK independents (30+ Nov reviews each)",https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,total_nov_2026_reviews,UK Chains (8),8145,reviews,Complete November 2026 public 1-5 star review count across 8 named chains,https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,total_nov_2026_reviews,UK Independents (13),1373,reviews,Complete November 2026 public 1-5 star review count across 13 independent stores (30+ Nov reviews each),https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,share_1_2_star_reviews,UK Chains (8),12.0,pct_of_all_reviews,"978 1-2 star reviews out of 8,145 total November reviews",https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,share_1_2_star_reviews,UK Independents (13),6.7,pct_of_all_reviews,"92 1-2 star reviews out of 1,373 total November reviews",https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,retailer_fault_share_1_2_star,UK Chains (8),92.0,pct_of_1_2_star_reviews,900 of 978 1-2 star reviews caused by retailer (excludes 76 pure courier and 2 star-score errors),https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,retailer_fault_share_1_2_star,UK Independents (13),96.7,pct_of_1_2_star_reviews,89 of 92 1-2 star reviews caused by retailer (excludes 3 pure courier failures; 97% rounded),https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,arrival_and_support_share_1_2_star,UK Chains (8),43.0,pct_of_1_2_star_reviews,"421 of 978 1-2 star reviews involve arrival, checkout, wrong/missing item, or unreachable support",https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,arrival_and_support_share_1_2_star,UK Independents (13),48.9,pct_of_1_2_star_reviews,"45 of 92 1-2 star reviews involve arrival, checkout, wrong/missing item, or unreachable support (49% rounded)",https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,blind_spot_3_4_star_share_of_retailer_faults,UK Chains (8),31.1,pct_of_1_4_star_retailer_faults,"406 of 1,306 total 1-4 star retailer faults occur in 3-4 star reviews (+45% above 1-2 star alone)",https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,blind_spot_3_4_star_share_of_retailer_faults,UK Independents (13),36.4,pct_of_1_4_star_retailer_faults,51 of 140 total 1-4 star retailer faults occur in 3-4 star reviews (+57% above 1-2 star alone),https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,reply_rate_1_2_star,UK Chains (8),92.3,pct_of_1_2_star_reviews,903 of 978 1-2 star reviews received a public brand reply (92% rounded),https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,reply_rate_3_star,UK Chains (8),37.2,pct_of_3_star_reviews,96 of 258 3-star reviews received a public brand reply (37% rounded),https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,reply_rate_4_star,UK Chains (8),31.0,pct_of_4_star_reviews,126 of 407 4-star reviews received a public brand reply (31% rounded),https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,reply_rate_1_2_star,UK Independents (13),75.0,pct_of_1_2_star_reviews,69 of 92 1-2 star reviews received a public store reply,https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,reply_rate_3_star,UK Independents (13),95.0,pct_of_3_star_reviews,19 of 20 3-star reviews received a public store reply,https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,reply_rate_4_star,UK Independents (13),84.2,pct_of_4_star_reviews,48 of 57 4-star reviews received a public store reply,https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,gift_packaging_share_of_3_4_star_flaws,UK Chains (8),41.6,pct_of_3_4_star_flaws,186 of 447 3-4 star reviews citing a flaw involve gift packaging and presentation (42% rounded),https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,missing_order_number_in_1_2_star_replies,UK Independents (13),20.3,pct_of_1_2_star_replies,14 of 69 public 1-2 star replies ask the customer for a missing order number (20% rounded),https://rewuu.com/blog/uk-jewellery-nov-2026
+2026-11,missing_order_number_in_1_2_star_replies,UK Chains (8),1.8,pct_of_1_2_star_replies,16 of 903 public 1-2 star replies ask the customer for a missing order number,https://rewuu.com/blog/uk-jewellery-nov-2026
